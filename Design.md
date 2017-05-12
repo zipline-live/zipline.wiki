@@ -6,6 +6,7 @@ Simulation Class           Live Trading Class
 * Blotter                    BlotterLive
 * DataPortal                 DataPortalLive
 * AlgorithmSimulator         AlgorithmLiveTrader
+* MinuteSimulationClock      RealtimeClock
 
 New Classes
 ==================
