@@ -3,12 +3,12 @@
 
 Simulation Class           Live Trading Class
 ==============================================
-Blotter                    BlotterLive
-DataPortal                 DataPortalLive
-AlgorithmSimulator         AlgorithmLiveTrader
+* Blotter                    BlotterLive
+* DataPortal                 DataPortalLive
+* AlgorithmSimulator         AlgorithmLiveTrader
 
 New Classes
 ==================
-BrokerClient
-IBBrokerClient
-SimulatedClient
+* BrokerClient
+* IBBrokerClient
+* SimulatedClient
