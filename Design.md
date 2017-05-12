@@ -1,12 +1,12 @@
 # Zipline-live Software Design 
 
 
-Simulation Class           Live Trading Class
-==============================================
-* Blotter                    BlotterLive
-* DataPortal                 DataPortalLive
-* AlgorithmSimulator         AlgorithmLiveTrader
-* MinuteSimulationClock      RealtimeClock
+|Simulation Class|Live Trading Class|
+|---|---|
+|Blotter|BlotterLive|
+|DataPortal|DataPortalLive|
+|AlgorithmSimulator|AlgorithmLiveTrader|
+|MinuteSimulationClock|RealtimeClock|
 
 New Classes
 ==================
